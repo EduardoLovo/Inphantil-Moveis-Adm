@@ -19,7 +19,12 @@ if (base) {
 }
 
 const nextConfig: NextConfig = {
-  images: { remotePatterns },
+  images: {
+    remotePatterns,
+    // O otimizador da Vercel tem cota mensal; ao estourar, responde 402 e as
+    // imagens quebram. Servimos direto do R2 (como o modal já faz).
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
