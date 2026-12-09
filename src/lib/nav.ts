@@ -4,6 +4,7 @@ import {
   ShieldHalf,
   Rows3,
   BedDouble,
+  Layers,
   FileText,
   Truck,
   Package,
@@ -52,6 +53,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { label: "Protetor de parede", href: "/protetor-parede", icon: ShieldHalf, roles: ALL },
       { label: "Tapete", href: "/tapete", icon: Rows3, roles: ALL },
       { label: "Cama", href: "/cama", icon: BedDouble, roles: ALL },
+      { label: "Lençol", href: "/lencol", icon: Layers, roles: ALL },
     ],
   },
   {
